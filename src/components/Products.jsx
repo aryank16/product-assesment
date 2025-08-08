@@ -1,12 +1,10 @@
-import React, { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 
 
 
 import Skeleton from "react-loading-skeleton";
 import "react-loading-skeleton/dist/skeleton.css";
 
-import { Link } from "react-router-dom";
-import toast from "react-hot-toast";
 import ProductCard from "./ProductCard";
 
 const Products = () => {
@@ -15,7 +13,7 @@ const Products = () => {
   const [loading, setLoading] = useState(false);
 
   let componentMounted = true;
- 
+
   
 
   useEffect(() => {
