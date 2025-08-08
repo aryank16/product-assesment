@@ -70,33 +70,7 @@ const ProductCard = ({ product }) => {
             
           </div>
 
-          {/* <div className="dropdown">
-          <button
-            className="btn btn-dark dropdown-toggle m-1"
-            type="button"
-            data-bs-toggle="dropdown"
-            aria-expanded="false"
-          >
-            Select Variant
-          </button>
-          <ul className="dropdown-menu">
-            <option>
-              
-                S
-             
-            </li>
-            <li>
-              
-                M
-              
-            </li>
-            <li>
-             
-                L
-              
-            </li>
-          </ul>
-        </div> */}
+         
           <button className="btn btn-dark m-1" disabled={!productCount}>
             <Link
               to={"/product/" + product.id}
